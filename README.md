@@ -30,15 +30,15 @@ The goal is not just to read about these concepts, but to reproduce and observe 
                     └────────┬────────┘
                              │
                              ▼
-                    ┌─────────────────┐
-                    │    Service A    │
-                    │    Port 8081    │
-                    │                 │
-                    │ Timeout         │
-                    │ Retry            │
-                    │ Backoff + Jitter │
-                    │ Circuit Breaker  │
-                    └────────┬────────┘
+                    ┌───────────────────┐
+                    │    Service A      │
+                    │    Port 8081      │
+                    │                   │
+                    │ Timeout           │
+                    │ Retry             │
+                    │ Backoff + Jitter  │
+                    │ Circuit Breaker   │
+                    └────────┬──────────┘
                              │ HTTP
                              ▼
                     ┌─────────────────┐
